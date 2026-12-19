@@ -1,6 +1,6 @@
 ---
 name: sigmaos-gpu-manager-maintenance
-description: Maintain SigmaOS-gpu-manager (system): SigmaOS integration for NVIDIA settings: package management, config deployment, and CLI helpers.
+description: "Maintain SigmaOS-gpu-manager (system): SigmaOS integration for NVIDIA settings: package management, config deployment, and CLI helpers."
 ---
 
 # SigmaOS-gpu-manager Maintenance & Parity Skill
