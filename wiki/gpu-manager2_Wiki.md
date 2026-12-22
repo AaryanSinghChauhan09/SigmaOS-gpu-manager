@@ -4,7 +4,7 @@ SigmaOS integration for NVIDIA settings: package management, config deployment, 
 
 ## Component contract
 
-- **Provides:** app-manager:gpu-manager
+- **Provides:** `app-manager:gpu-manager`
 - **Maturity:** Implemented
 - **Language:** shell
 
