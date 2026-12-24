@@ -1,10 +1,10 @@
 # SigmaOS-gpu-manager
 
-SigmaOS integration for NVIDIA settings: package management, config deployment, and CLI helpers.
+Integration for NVIDIA settings: package management, config deployment, and CLI helpers.
 
 ## Overview
 
-`SigmaOS-gpu-manager` — SigmaOS integration for NVIDIA settings: package management, config deployment, and CLI helpers. It follows the fleet-wide
+`SigmaOS-gpu-manager` — Integration for NVIDIA settings: package management, config deployment, and CLI helpers. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, and SigmaOS identity only.
 

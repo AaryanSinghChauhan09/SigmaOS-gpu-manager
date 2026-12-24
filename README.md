@@ -1,6 +1,6 @@
 # SigmaOS-gpu-manager
 
-- **Description:** SigmaOS integration for NVIDIA settings: package management, config deployment, and CLI helpers.
+- **Description:** Integration for NVIDIA settings: package management, config deployment, and CLI helpers.
 - **Language:** shell · **Maturity:** Implemented
 - **Implementation:** Rust crate — 1 source file(s), ~50 non-empty LOC
 - **Tests:** inline/unit tests detected

@@ -13,7 +13,7 @@ Use this skill whenever modifying `SigmaOS-gpu-manager` code, tests, manifests, 
 |-------|-------|
 | **Name** | `SigmaOS-gpu-manager` |
 | **Kebab** | `gpu-manager` |
-| **Description** | SigmaOS integration for NVIDIA settings: package management, config deployment, and CLI helpers. |
+| **Description** | Integration for NVIDIA settings: package management, config deployment, and CLI helpers. |
 | **Version** | 0.1.0 |
 | **Kind** | component |
 | **Category** | Utilities |
