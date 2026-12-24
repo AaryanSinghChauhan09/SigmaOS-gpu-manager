@@ -1,6 +1,6 @@
 ---
 name: sigmaos-debian-mint-parity
-description: Debian trixie and Linux Mint parity rules for SigmaOS-gpu-manager (system, Rust).
+description: Debian trixie and Linux Mint parity rules for SigmaOS-gpu-manager (system, Shell).
 ---
 
 # SigmaOS-gpu-manager — Debian & Linux Mint Parity Skill
